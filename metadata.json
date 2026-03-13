@@ -1,0 +1,8 @@
+{
+  "name": "Zipay Secure Payments",
+  "description": "A high-security digital payment platform featuring biometric authentication, AI fraud detection, and encrypted transaction systems.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
